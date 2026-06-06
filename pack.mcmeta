@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "pack_format": 64,
+    "supported_formats": [9, 84],
+    "min_format": [9, 0],
+    "max_format": [84, 0],
+    "description": "Faithful 32x TRMT fix"
+  }
+}
